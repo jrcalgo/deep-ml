@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:13:17.417Z",
+  "generated_at": "2026-12-31T19:33:40.359Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -261,6 +261,17 @@
       "last_pushed_at": "2026-12-31T19:13:16.301Z",
       "language": "python",
       "lines": 5
+    },
+    "math:8": {
+      "kind": "math",
+      "id": "8",
+      "title": "Vector Norms and Linear Independence",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/8",
+      "path": "math/0008-vector-norms-and-linear-independence",
+      "first_solved_at": "2026-12-31T19:33:39.809Z",
+      "last_pushed_at": "2026-12-31T19:33:39.809Z"
     }
   }
 }
